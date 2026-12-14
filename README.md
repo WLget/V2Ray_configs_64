@@ -15,16 +15,20 @@
 ### [订阅地址：]()
 ```https://raw.githubusercontent.com/WLget/V2Ray_configs_64/refs/heads/master/ConfigSub_list.txt```
 
-`http://143.246.60.254/sub.txt`
-
-`http://43.155.182.152/sub.txt`
-
 ### [节点复制可用：]()
-`vless://3a6ca9e9-79fa-4dc5-9da3-2fe7681575f4@wells.aisb.dpdns.org:443?encryption=none&security=tls&sni=wells.aisb.dpdns.org&type=ws&host=wells.aisb.dpdns.org&path=%2Fdac11c16a4b1#CF-VLESS-443`
+`vless://408f08d0-898a-43ab-80b8-574c739ecfb1@198.46.187.31:52001?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=BlGA_6mnhd_yhrrlaD48mnFsp4oZaI-TCC1RNoYSuis&sid=ef48b69e71f89afb&type=tcp&headerType=none#VPS2-Reality
+`
+`vless://f448f3c8-65c9-47eb-acbb-b4ab47efd5f3@38.80.191.149:8443?encryption=none&security=reality&sni=www.tesla.com&fp=chrome&pbk=tpkG9f00gC7PB6wsxkFobYtbEN3bUpR5PQSxEUiTsgE&sid=304a7877c2a41265&type=tcp&headerType=none#US-8443-Reality`
+`vless://bcdd0a94-5ddc-4c68-b947-0ba4a64ee4e8@proxy.csctvawtfagent.com:443?encryption=none&security=tls&sni=proxy.csctvawtfagent.com&alpn=h2&fp=chrome&type=xhttp&host=proxy.csctvawtfagent.com&path=%2Fvless-sv&mode=auto#%F0%9F%87%BA%F0%9F%87%B8%20%E7%A1%85%E8%B0%B7%20VPS%20CF`
+`vless://1b777abb-e104-408e-b2a0-db3a38f433e4@216.144.233.50:23103?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.bing.com&fp=chrome&pbk=8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw&sid=68fe8b46be07cec2&type=tcp&headerType=none#Suoha_Node-VLESS-Reality-ResidentialJP`
+`vless://763ab48f-a153-4dea-bcd8-e99bb8aa718b@35.206.250.97:8444?encryption=none&security=tls&sni=35-206-250-97.nip.io&alpn=h2%2Chttp%2F1.1&fp=chrome&type=tcp&headerType=none#Taiwan-VLESS-TLS`
+`vless://c6216cae-2895-4289-bd19-f1aafb8319ef@103.56.219.242:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=XPYDkIriMjoMkMynC1H0p4eRs2-6-Jrwl9iUwHcjQxQ&sid=34f8e58be7d7693c&type=tcp&headerType=none#Tokyo-Reality-443`
+`trojan://GangUs2026Tr0jan@38.80.191.149:8444?security=tls&sni=www.tesla.com&allowInsecure=1&type=tcp&headerType=none#US-8444-Trojan`
+`vless://148f4c48-f8a2-4d27-bf8d-a3fed6f62dc7@20.94.203.228.nip.io:443?encryption=none&security=tls&sni=20.94.203.228.nip.io&type=ws&host=20.94.203.228.nip.io&path=%2Fray#Azure-WestUS2`
+`vless://cf9b375b-0eff-4762-b312-1ed73c051940@cf.meiqiu816.top:2083?encryption=none&security=tls&sni=cf.meiqiu816.top&fp=chrome&type=ws&host=cf.meiqiu816.top&path=%2Fcfws#CF-VLESS-WS`
+`trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&sni=proxy.csctvawtfagent.com&fp=chrome&type=ws&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf#SV-CF-Trojan
+`
 
-`trojan://l1i3439kt53JrNtYOCuFIm_J@wells.aisb.dpdns.org:2083?security=tls&sni=wells.aisb.dpdns.org&type=ws&host=wells.aisb.dpdns.org&path=%2Fdac11c16a4b1#CF-Trojan-2083`
-
-`vless://fa895069-bfe5-42c9-9f30-f918e1e442c1@143.246.60.254:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=ccJ6xUaUhUxN6GEj6a1vqsQDNDTJJX1KYSURY5pJpBE&sid=eb68848e2575a1f4&type=tcp&headerType=none#MyVPN-US`
 
 # Clash免费节点订阅
 ### [订阅地址：]() 下列订阅地址已测试Clash/Clash Verge/NekoBox软件均可使用，复制到软件下载，其他暂未测试！
